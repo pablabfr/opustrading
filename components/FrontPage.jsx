@@ -5,6 +5,7 @@ import { fmtDuration, marketStatuses, timeAgo } from "@/lib/time";
 import CountUp from "./CountUp";
 import StoryCard from "./StoryCard";
 import TVWidget from "./TVWidget";
+import MarketData from "./MarketData";
 import { SummaryGlyph } from "./Icons";
 
 export function SectionTitle({ children, aside }) {
@@ -135,6 +136,11 @@ export default function FrontPage({ data, lead, top, now, prefs, theme, onOpenCh
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="block" id="market-data">
+        <SectionTitle>Market data</SectionTitle>
+        <MarketData theme={theme} />
       </section>
     </>
   );

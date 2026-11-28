@@ -6,6 +6,7 @@ import { useAccount, useLiveNews, useNow } from "@/lib/hooks";
 import { useSettings } from "@/lib/settings";
 import AdSlot from "./AdSlot";
 import AuthModal from "./AuthModal";
+import CommandBar from "./CommandBar";
 import ChartModal from "./ChartModal";
 import Feed from "./Feed";
 import Footer from "./Footer";
@@ -32,6 +33,20 @@ export default function HomeClient({ initialData }) {
   const [chart, setChart] = useState(null);
   const [auth, setAuth] = useState({ open: false, mode: "signin", reason: "" });
   const [toast, setToast] = useState("");
+  const [cmdOpen, setCmdOpen] = useState(false);
+
+  // "/" or Ctrl/Cmd+K opens the ticker search from anywhere (except while typing in a box).
+  useEffect(() => {
+    const onKey = (e) => {
+      const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
+      if ((e.key === "k" && (e.ctrlKey || e.metaKey)) || (e.key === "/" && !typing)) {
+        e.preventDefault();
+        setCmdOpen(true);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
 
   // Open on the reader's preferred section (from Settings), once.
   const appliedDefault = useRef(false);
@@ -162,6 +177,7 @@ export default function HomeClient({ initialData }) {
         theme={theme}
         onToggleTheme={() => update({ theme: theme === "light" ? "dark" : "light" })}
         onMenu={() => setMenuOpen(true)}
+        onOpenSearch={() => setCmdOpen(true)}
         account={account}
         onSignIn={() => openAuth("signin")}
         live={live}
@@ -221,6 +237,7 @@ export default function HomeClient({ initialData }) {
       />
       <ChartModal chart={chart} onClose={() => setChart(null)} theme={theme || "dark"} saved={chart ? watchSet.has(chart.symbol) : false} onToggleWatch={toggleWatch} />
       <AuthModal open={auth.open} mode={auth.mode} reason={auth.reason} onClose={() => setAuth((a) => ({ ...a, open: false }))} />
+      <CommandBar open={cmdOpen} onClose={() => setCmdOpen(false)} articles={visible} watchlist={account.watchlist} onOpenChart={openChart} onPickSection={pickSection} />
       <div className={`toast ${toast ? "is-on" : ""}`} role="status" aria-live="polite">
         {toast}
       </div>

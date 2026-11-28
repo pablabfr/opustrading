@@ -8,6 +8,7 @@ Free, live, AI-explained stock market news, paid for by ads and broker affiliate
 - **Looks:** a newspaper-style front page inspired by CNN and BBC (lead story, Top stories, Markets, Latest, "Most mentioned stocks"), in the reactbits.dev colour scheme. Apple's San Francisco font on Apple devices (Inter elsewhere), a slide-out menu with dropdowns, and calm motion.
 - **Every story** has a one-line AI summary (styled like phone notification summaries), a "Why it matters" note, and the stocks it affects, each marked good, bad or mixed news, with live prices and a tap-to-open chart.
 - **Settings page:** theme, accent colour, text size, compact layout, reduce motion, default section, hide topics or sources, AI summaries and prices on/off, refresh speed, watchlist alerts, time zone and clock format, account (password, sign out, delete), and ad privacy choices. Saved on the reader's device.
+- **Pro tools:** a Market data panel (sector heatmap for the S&P 500, Nasdaq 100 and FTSE 100, top movers, an economic calendar and currency cross-rates), plus a terminal-style ticker search: press `/` or `Ctrl+K` anywhere, type any ticker and press Enter for its live chart.
 - **Components inspired by [React Bits](https://reactbits.dev)** (Count Up, Spotlight Card, Pill Nav, Scroll Velocity, Fade Content), rewritten as lightweight versions so the site stays fast.
 - **Installable:** people can "Add to Home Screen" on their phone and it opens like an app.
 

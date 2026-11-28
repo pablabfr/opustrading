@@ -196,7 +196,11 @@ if (fresh.length && !DEMO) {
     else throw err;
   }
 } else if (fresh.length && DEMO) {
-  added = fresh.map((a) => ({ ...stripSnippet(a), pending: true, tldr: "", summary: "", why_it_matters: "", category: "", sentiment: "", tickers: [] }));
+  // Demo mode only adds brand-new headlines; it never blanks out stories that already have content.
+  const existingIds = new Set(existing.articles.map((a) => a.id));
+  added = fresh
+    .filter((a) => !existingIds.has(a.id))
+    .map((a) => ({ ...stripSnippet(a), pending: true, tldr: "", summary: "", why_it_matters: "", category: "", sentiment: "", tickers: [] }));
 }
 
 // Newest version of each article wins (so pending ones get replaced once summarised).

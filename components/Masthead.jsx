@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { BASE, site } from "@/lib/site";
 import { ZONE_LABEL, clockTime, dateline, fmtDuration, marketStatuses } from "@/lib/time";
 import SectionNav from "./SectionNav";
-import { IconMenu, IconMoon, IconSettings, IconSun, IconUser, Logo, Wordmark } from "./Icons";
+import { IconMenu, IconMoon, IconSearch, IconSettings, IconSun, IconUser, Logo, Wordmark } from "./Icons";
 
 export function AccountMenu({ account, onDeleted }) {
   const [open, setOpen] = useState(false);
@@ -61,7 +61,7 @@ function MarketLine({ now }) {
   );
 }
 
-export default function Masthead({ now, prefs, theme, onToggleTheme, onMenu, account, onSignIn, live, sections, activeSection, onPickSection }) {
+export default function Masthead({ now, prefs, theme, onToggleTheme, onMenu, onOpenSearch, account, onSignIn, live, sections, activeSection, onPickSection }) {
   return (
     <>
       <div className="dateline">
@@ -80,6 +80,11 @@ export default function Masthead({ now, prefs, theme, onToggleTheme, onMenu, acc
             <Logo />
             <Wordmark />
           </a>
+          <button type="button" className="cmd-trigger" onClick={onOpenSearch} aria-label="Search tickers (press / or Ctrl+K)">
+            <IconSearch width={16} height={16} />
+            <span className="cmd-trigger-text">Search tickers</span>
+            <kbd>/</kbd>
+          </button>
           <div className="topbar-actions">
             <span className={`live-badge ${live.online ? "" : "is-off"}`} title={live.online ? "Updating automatically" : "Connection lost, retrying"}>
               <span className="live-dot" aria-hidden="true" />
