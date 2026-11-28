@@ -41,14 +41,14 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#120f17" },
-    { media: "(prefers-color-scheme: light)", color: "#f7f5fa" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e0f12" },
+    { media: "(prefers-color-scheme: light)", color: "#f6f7f9" },
   ],
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB" data-theme="dark" data-accent="violet" data-text="md" data-density="comfortable" data-motion="full" className={inter.variable} suppressHydrationWarning>
+    <html lang="en-GB" data-theme="dark" data-accent="amber" data-text="md" data-density="comfortable" data-motion="full" className={inter.variable} suppressHydrationWarning>
       <head>
         <meta httpEquiv="Content-Security-Policy" content={CSP} />
         <script dangerouslySetInnerHTML={{ __html: SETTINGS_BOOT_SCRIPT }} />

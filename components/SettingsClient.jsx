@@ -78,10 +78,10 @@ function ChipToggles({ items, hidden, onChange }) {
 }
 
 const ACCENTS = [
+  ["amber", "Amber"],
   ["violet", "Violet"],
   ["blue", "Blue"],
   ["green", "Green"],
-  ["amber", "Amber"],
   ["pink", "Pink"],
 ];
 

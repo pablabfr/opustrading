@@ -20,36 +20,29 @@ export const IconSettings = (p) => (<svg {...base} {...p}><circle cx="12" cy="12
 export const IconChart = (p) => (<svg {...base} {...p}><path d="M4 19V5M4 19h16" /><path d="M8 15l3-4 3 2 5-6" /></svg>);
 export const IconPlus = (p) => (<svg {...base} {...p}><path d="M12 5v14M5 12h14" /></svg>);
 
-/** The little "summary" mark shown next to AI summaries (lines + a spark), like phone notification summaries. */
+/** The small "summary" mark shown next to one-line summaries (text lines, like a notification summary). */
 export function SummaryGlyph(p) {
   return (
-    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true" {...p}>
-      <path d="M1.5 4h7M1.5 8h9M1.5 12h6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-      <path d="M12.5 1.2l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z" fill="currentColor" />
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true" {...p}>
+      <path d="M2 4h12M2 8h12M2 12h7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
   );
 }
 
-/** Logo mark: three rising candlesticks in a rounded tile. */
-export function Logo({ size = 30 }) {
+/** Logo mark: three rising candlesticks on a flat tile. */
+export function Logo({ size = 28 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" className="logo-mark">
-      <defs>
-        <linearGradient id="ot-logo-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" style={{ stopColor: "var(--brand)" }} />
-          <stop offset="1" style={{ stopColor: "var(--accent)" }} />
-        </linearGradient>
-      </defs>
-      <rect width="32" height="32" rx="9" fill="url(#ot-logo-grad)" />
-      <g stroke="#fff" strokeWidth="1.6" strokeLinecap="round">
-        <path d="M9 15.5v10" opacity="0.75" />
-        <path d="M16 10.5v12" opacity="0.85" />
+      <rect width="32" height="32" rx="6" style={{ fill: "var(--accent)" }} />
+      <g style={{ stroke: "var(--accent-ink)" }} strokeWidth="1.6" strokeLinecap="round">
+        <path d="M9 15.5v10" />
+        <path d="M16 10.5v12" />
         <path d="M23 5.5v12" />
       </g>
-      <g fill="#fff">
-        <rect x="7" y="18" width="4" height="5.5" rx="1" opacity="0.75" />
-        <rect x="14" y="13" width="4" height="7" rx="1" opacity="0.85" />
-        <rect x="21" y="8" width="4" height="7.5" rx="1" />
+      <g style={{ fill: "var(--accent-ink)" }}>
+        <rect x="7" y="18" width="4" height="5.5" rx="0.5" />
+        <rect x="14" y="13" width="4" height="7" rx="0.5" />
+        <rect x="21" y="8" width="4" height="7.5" rx="0.5" />
       </g>
     </svg>
   );

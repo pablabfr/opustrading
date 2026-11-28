@@ -1,57 +1,57 @@
 /* =========================================================
-   Colour scheme based on reactbits.dev (deep violet-black, soft lilac, electric violet)
+   Neutral terminal palette: flat greys, one restrained amber accent
    ========================================================= */
 :root,
 [data-theme="dark"] {
-  --bg: #120f17;
-  --bg-2: #0e0b13;
-  --surface: #1b1722;
-  --surface-2: #221d2b;
-  --surface-3: #2c2636;
-  --hover: #373044;
-  --border: #2f293a;
-  --border-strong: #423a50;
-  --text: #f6f4f9;
-  --text-2: #d6d1de;
-  --muted: #96909f;
-  --faint: #6c637a;
-  --pos: #4ade80;
-  --neg: #fb7185;
-  --mix: #fbbf24;
-  --live: #ff3b5c;
-  --shadow: 0 8px 32px rgb(0 0 0 / 0.4);
-  --glass: rgb(18 15 23 / 0.82);
+  --bg: #0e0f12;
+  --bg-2: #0b0c0e;
+  --surface: #15171b;
+  --surface-2: #1b1e23;
+  --surface-3: #23272d;
+  --hover: #262a31;
+  --border: #23262c;
+  --border-strong: #31353d;
+  --text: #e8eaed;
+  --text-2: #c3c7cd;
+  --muted: #8b9098;
+  --faint: #5f646c;
+  --pos: #26a69a;
+  --neg: #ef5350;
+  --mix: #e0a030;
+  --live: #ef5350;
+  --shadow: 0 6px 24px rgb(0 0 0 / 0.45);
+  --glass: #0e0f12;
   color-scheme: dark;
 }
 [data-theme="light"] {
-  --bg: #f7f5fa;
+  --bg: #f6f7f9;
   --bg-2: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f2eef7;
-  --surface-3: #e8e2f0;
-  --hover: #ebe5f3;
-  --border: #e4deec;
-  --border-strong: #cfc6dc;
-  --text: #17131d;
-  --text-2: #3b3445;
-  --muted: #6b6477;
-  --faint: #9890a4;
-  --pos: #15803d;
-  --neg: #be123c;
-  --mix: #a16207;
-  --live: #e11d48;
-  --shadow: 0 8px 32px rgb(40 20 70 / 0.1);
-  --glass: rgb(247 245 250 / 0.86);
+  --surface-2: #f1f3f5;
+  --surface-3: #e7eaee;
+  --hover: #eceef1;
+  --border: #e2e5e9;
+  --border-strong: #ccd1d7;
+  --text: #131722;
+  --text-2: #363b45;
+  --muted: #6a707a;
+  --faint: #9aa0a8;
+  --pos: #089981;
+  --neg: #e5383b;
+  --mix: #b7791f;
+  --live: #e5383b;
+  --shadow: 0 6px 24px rgb(15 20 30 / 0.1);
+  --glass: #ffffff;
   color-scheme: light;
 }
 
-/* Accent colours (Settings → Appearance) */
-:root, [data-accent="violet"] { --accent: #a855f7; --accent-2: #b497cf; --brand: #5227ff; --accent-ink: #ffffff; }
-[data-accent="blue"] { --accent: #60a5fa; --accent-2: #9cc3f5; --brand: #2563eb; --accent-ink: #0b1020; }
-[data-accent="green"] { --accent: #34d399; --accent-2: #8fdcbc; --brand: #059669; --accent-ink: #052e1f; }
-[data-accent="amber"] { --accent: #fbbf24; --accent-2: #f2d48a; --brand: #d97706; --accent-ink: #241a02; }
-[data-accent="pink"] { --accent: #f472b6; --accent-2: #f2a7cc; --brand: #db2777; --accent-ink: #2a0716; }
-[data-theme="light"][data-accent="violet"] { --accent: #7c3aed; --accent-2: #9a7bc0; --brand: #5227ff; --accent-ink: #fff; }
+/* Accent colours (Settings → Appearance). Amber is the default. */
+:root, [data-accent="amber"] { --accent: #f2a93b; --accent-2: #c9944a; --brand: #f2a93b; --accent-ink: #111214; }
+[data-accent="violet"] { --accent: #a78bfa; --accent-2: #9b8cc9; --brand: #a78bfa; --accent-ink: #111214; }
+[data-accent="blue"] { --accent: #60a5fa; --accent-2: #86a9d6; --brand: #60a5fa; --accent-ink: #0b1020; }
+[data-accent="green"] { --accent: #34d399; --accent-2: #7fbfa6; --brand: #34d399; --accent-ink: #052e1f; }
+[data-accent="pink"] { --accent: #f472b6; --accent-2: #c98aa9; --brand: #f472b6; --accent-ink: #2a0716; }
+[data-theme="light"][data-accent="violet"] { --accent: #6d28d9; --accent-2: #8b72c4; --brand: #6d28d9; --accent-ink: #fff; }
 [data-theme="light"][data-accent="blue"] { --accent: #2563eb; --accent-2: #6b8fd6; --brand: #1d4ed8; --accent-ink: #fff; }
 [data-theme="light"][data-accent="green"] { --accent: #047857; --accent-2: #4f9f83; --brand: #065f46; --accent-ink: #fff; }
 [data-theme="light"][data-accent="amber"] { --accent: #b45309; --accent-2: #c98a3d; --brand: #92400e; --accent-ink: #fff; }
@@ -61,7 +61,7 @@
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", var(--font-inter), "Segoe UI", system-ui, sans-serif;
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-  --radius: 14px;
+  --radius: 6px;
   --header: 104px;
   font-size: 15px;
 }
@@ -471,10 +471,10 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 .swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--border-strong); transition: box-shadow 0.2s, transform 0.15s var(--ease); }
 .swatch:hover { transform: scale(1.08); }
 .swatch.is-active { box-shadow: 0 0 0 2px var(--text); }
-.sw-violet { background: #a855f7; }
+.sw-violet { background: #a78bfa; }
 .sw-blue { background: #3b82f6; }
 .sw-green { background: #10b981; }
-.sw-amber { background: #f59e0b; }
+.sw-amber { background: #f2a93b; }
 .sw-pink { background: #ec4899; }
 .chip-toggles { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip-toggle { height: 32px; padding: 0 12px; border-radius: 99px; font-size: 0.87rem; font-weight: 600; border: 1px solid var(--border); color: var(--faint); text-decoration: line-through; transition: all 0.2s var(--ease); }
@@ -582,3 +582,78 @@ kbd { display: inline-grid; place-items: center; min-width: 20px; height: 20px; 
   .wordmark-tld { display: none; }
   .tiles { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* =========================================================
+   Sleek pass: flat, neutral, data-dense (TradingView-like, our own accent)
+   ========================================================= */
+.site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
+.btn { border-radius: 4px; }
+.btn-sm { border-radius: 4px; }
+.icon-btn { border-radius: 4px; }
+.menu-btn { border-radius: 4px; }
+
+/* Logo + wordmark */
+.wordmark { font-weight: 600; letter-spacing: -0.02em; }
+.wordmark b { font-weight: 800; }
+.wordmark-tld { background: none; color: var(--muted); padding: 0; margin-left: 0; font-size: 1em; font-weight: 500; vertical-align: baseline; border-radius: 0; }
+.avatar { background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong); font-weight: 700; }
+
+/* Live indicator: quiet text, not a red pill */
+.live-badge { background: none; color: var(--text-2); padding: 0 6px; letter-spacing: 0.08em; font-size: 0.7rem; }
+.live-badge .live-dot { background: var(--live); }
+.live-badge.is-off { background: none; color: var(--faint); }
+
+/* Section bar: underline tabs */
+.secnav-track { gap: 0; padding-bottom: 0; }
+.secnav-pill { top: auto; bottom: 0; height: 2px; border-radius: 0; background: var(--accent); }
+.secnav-item { height: 40px; border-radius: 0; padding: 0 14px; font-weight: 600; font-size: 0.88rem; }
+.site-header .wrap:last-child { border-top: 1px solid var(--border); }
+
+/* Headline ticker */
+.latest { height: 34px; }
+.latest-label { font-size: 0.7rem; letter-spacing: 0.1em; color: var(--muted); }
+.ls-item { font-size: 0.83rem; }
+.ls-time { color: var(--text); }
+
+/* Panels and cards: flat, small radius, no glow */
+.spot::after { display: none; }
+.story-lead { border-radius: var(--radius); padding: 24px; }
+.story-grid { border-radius: var(--radius); }
+.story-list { border-radius: 0; padding: 16px 4px; }
+.story-list:hover { background: var(--surface); }
+.briefing, .stat, .panel, .tile, .exchanges, .md, .set-card, .search, .cmd-trigger { border-radius: var(--radius); }
+.tile:hover { border-color: var(--border-strong); }
+.top-grid { gap: 12px; }
+
+/* Typography: calmer kickers and tags */
+.kicker { color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.06em; }
+.source { color: var(--text-2); }
+.mood-tag, .new-tag { border-radius: 3px; font-size: 0.68rem; letter-spacing: 0.02em; }
+.new-tag { background: var(--accent); color: var(--accent-ink); }
+.headline a:hover { text-decoration-color: var(--text); }
+.story-lead .headline { font-weight: 700; letter-spacing: -0.025em; }
+.section-title { border-top-color: var(--border); }
+.section-title::before { width: 32px; height: 2px; top: -1px; }
+.section-title h2 { font-size: 1.05rem; font-weight: 700; text-transform: none; }
+.rank { color: var(--faint); font-size: 1.25rem; }
+
+/* AI summary: plain, quiet, still clearly labelled */
+.ai-sum { font-style: normal; color: var(--text-2); }
+.ai-glyph { color: var(--faint); }
+
+/* Stocks + chips */
+.stock, .chip-toggle, .seg, .seg button, .md-tabs button, .new-pill, .switch { border-radius: 4px; }
+.switch-knob { border-radius: 3px; }
+.stock { background: transparent; }
+.prices { border-radius: 4px; }
+
+/* Data numbers */
+.stat-value { font-weight: 700; letter-spacing: -0.02em; }
+
+/* Modals */
+.modal { border-radius: 8px; }
+.modal::backdrop { background: rgb(0 0 0 / 0.6); }
+
+/* Motion: fade only, no sliding */
+@keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modal-in { from { opacity: 0; } to { opacity: 1; } }
