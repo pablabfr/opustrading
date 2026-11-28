@@ -33,7 +33,7 @@
   "brokers": [
     { "name": "Trading 212", "url": "https://www.trading212.com/", "note": "Commission-free investing" },
     { "name": "eToro", "url": "https://www.etoro.com/", "note": "Stocks & crypto" },
-    { "name": "TradingView", "url": "https://www.tradingview.com/", "note": "Pro charts & market tools" }
+    { "name": "TradingView", "url": "https://www.tradingview.com/?aff_id=1176324&source=opustrading", "note": "Pro charts & market tools" }
   ],
 
   "heroSymbols": [
