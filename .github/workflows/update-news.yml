@@ -4,7 +4,8 @@ name: Update news
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Off-peak minutes: GitHub delays or skips jobs scheduled at busy times like :00 and :15.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: # lets you click "Run workflow" by hand
   push:
     branches: [main]
