@@ -1,0 +1,21 @@
+{
+  "name": "opustrading",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/postbuild.mjs",
+    "fetch": "node scripts/fetch-news.mjs",
+    "demo": "node scripts/fetch-news.mjs --demo",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0",
+    "@supabase/supabase-js": "2.119.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rss-parser": "3.13.0",
+    "zod": "4.6.7"
+  }
+}

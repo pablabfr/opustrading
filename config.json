@@ -1,0 +1,58 @@
+{
+  "siteName": "OpusTrading.news",
+  "shortName": "OpusTrading",
+  "tagline": "Live market news, explained in plain English. Free for everyone.",
+  "siteUrl": "https://opustrading.news",
+  "contactEmail": "hello@opustrading.news",
+
+  "ai": {
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "maxNewArticlesPerRun": 25
+  },
+
+  "maxArticlesKept": 200,
+  "maxArticleAgeDays": 5,
+
+  "feeds": [
+    { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/uk/business/rss" },
+    { "name": "Sky News", "url": "https://feeds.skynews.com/feeds/rss/business.xml" },
+    { "name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" },
+    { "name": "CNBC Markets", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html" },
+    { "name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+    { "name": "Investing.com", "url": "https://www.investing.com/rss/news.rss" }
+  ],
+
+  "ads": {
+    "adsenseClient": "",
+    "slots": { "top": "", "feed": "", "rail": "" },
+    "showInFeedEvery": 7
+  },
+
+  "brokers": [
+    { "name": "Trading 212", "url": "https://www.trading212.com/", "note": "Commission-free investing" },
+    { "name": "Freetrade", "url": "https://freetrade.io/", "note": "UK shares & ISAs" },
+    { "name": "eToro", "url": "https://www.etoro.com/", "note": "Stocks & crypto" }
+  ],
+
+  "heroSymbols": [
+    { "symbol": "FOREXCOM:UKXGBP", "label": "FTSE 100" },
+    { "symbol": "FOREXCOM:SPXUSD", "label": "S&P 500" },
+    { "symbol": "FX_IDC:GBPUSD", "label": "GBP/USD" },
+    { "symbol": "BITSTAMP:BTCUSD", "label": "Bitcoin" }
+  ],
+
+  "tickerTape": [
+    { "proName": "FOREXCOM:UKXGBP", "title": "FTSE 100" },
+    { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
+    { "proName": "FOREXCOM:NSXUSD", "title": "Nasdaq 100" },
+    { "proName": "FOREXCOM:DJI", "title": "Dow 30" },
+    { "proName": "FX_IDC:GBPUSD", "title": "GBP/USD" },
+    { "proName": "FX_IDC:GBPEUR", "title": "GBP/EUR" },
+    { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
+    { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" },
+    { "proName": "OANDA:XAUUSD", "title": "Gold" },
+    { "proName": "TVC:UKOIL", "title": "Brent Oil" }
+  ]
+}
