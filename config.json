@@ -32,8 +32,8 @@
 
   "brokers": [
     { "name": "Trading 212", "url": "https://www.trading212.com/", "note": "Commission-free investing" },
-    { "name": "Freetrade", "url": "https://freetrade.io/", "note": "UK shares & ISAs" },
-    { "name": "eToro", "url": "https://www.etoro.com/", "note": "Stocks & crypto" }
+    { "name": "eToro", "url": "https://www.etoro.com/", "note": "Stocks & crypto" },
+    { "name": "TradingView", "url": "https://www.tradingview.com/", "note": "Pro charts & market tools" }
   ],
 
   "heroSymbols": [

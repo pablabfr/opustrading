@@ -74,7 +74,7 @@ GitHub repo → **Actions → Update news → Run workflow**. About two minutes 
 
 ### 6. Money
 - **Ads:** apply at [adsense.google.com](https://adsense.google.com). Once approved, put your `ca-pub-…` ID in `config.json` → `ads.adsenseClient` (switch on Auto ads, or add slot IDs). In AdSense **Privacy & messaging**, create the UK/EEA consent message.
-- **Affiliates:** replace each broker's `url` in `config.json` with your affiliate link (Trading 212, eToro Partners, Freetrade referral, TradingView affiliate).
+- **Affiliates:** replace each `url` under `brokers` in `config.json` with your affiliate link: [Trading 212](https://affiliates.trading212.com/affiliate/signup), [eToro Partners](https://etoropartners.com) and [TradingView](https://www.tradingview.com/partner-program/). (Freetrade isn't listed: it has no public affiliate scheme, and its referral terms don't allow posting links publicly.)
 
 ---
 
